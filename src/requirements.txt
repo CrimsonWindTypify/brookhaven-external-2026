@@ -1,0 +1,2 @@
+# runtime pins for brookhaven-external-2026 (qmu7-9ac366)
+# 7f7d-a977
