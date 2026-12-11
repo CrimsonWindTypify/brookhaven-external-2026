@@ -1,0 +1,15 @@
+{
+  "build": "qmu7-9ac366",
+  "stack": [
+    "ruby",
+    "lua",
+    "python"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 115,
+  "rev": "2hfe-7d2a"
+}
